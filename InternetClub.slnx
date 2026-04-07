@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="ForDebug/ForDebug.csproj" Id="b003bb36-887b-4b50-98c5-af239815ddc5" />
+  <Project Path="InternetClub.Bll/InternetClub.Bll.csproj" Id="0340da39-a377-4cf7-9027-fb782276b893" />
+  <Project Path="InternetClub.Console/InternetClub.UI.csproj" />
+  <Project Path="InternetClub.Core/InternetClub.Core.csproj" Id="2dcb2b8a-eb48-406c-b08c-68e24d393331" />
+  <Project Path="InternetClub.Dal/InternetClub.Dal.csproj" Id="e6263157-b2be-4367-8179-e0f997a54d25" />
+</Solution>

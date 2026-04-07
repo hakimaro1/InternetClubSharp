@@ -1,0 +1,238 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.core\\dtos\\visitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|solutionrelative:internetclub.core\\dtos\\visitdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.core\\dtos\\stuffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|solutionrelative:internetclub.core\\dtos\\stuffdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.core\\dtos\\servicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|solutionrelative:internetclub.core\\dtos\\servicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.core\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|solutionrelative:internetclub.core\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.dal\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|solutionrelative:internetclub.dal\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.dal\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|solutionrelative:internetclub.dal\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.dal\\repositories\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|solutionrelative:internetclub.dal\\repositories\\visitrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.dal\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|solutionrelative:internetclub.dal\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.dal\\repositories\\servicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|solutionrelative:internetclub.dal\\repositories\\servicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.dal\\repositories\\stuffrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|solutionrelative:internetclub.dal\\repositories\\stuffrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E6263157-B2BE-4367-8179-E0F997A54D25}|InternetClub.Dal\\InternetClub.Dal.csproj|solutionrelative:internetclub.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|c:\\users\\sanya\\desktop\\intgame\\internetclub.console\\internetclub.core\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2DCB2B8A-EB48-406C-B08C-68E24D393331}|InternetClub.Core\\InternetClub.Core.csproj|solutionrelative:internetclub.core\\datacontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{e1b7d1f8-9b3c-49b1-8f4f-bfc63a88835d}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "VisitDto.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\VisitDto.cs",
+              "RelativeDocumentMoniker": "InternetClub.Core\\Dtos\\VisitDto.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\VisitDto.cs",
+              "RelativeToolTip": "InternetClub.Core\\Dtos\\VisitDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:56:42.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "StuffDto.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\StuffDto.cs",
+              "RelativeDocumentMoniker": "InternetClub.Core\\Dtos\\StuffDto.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\StuffDto.cs",
+              "RelativeToolTip": "InternetClub.Core\\Dtos\\StuffDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:56:20.429Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ServiceDto.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\ServiceDto.cs",
+              "RelativeDocumentMoniker": "InternetClub.Core\\Dtos\\ServiceDto.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\ServiceDto.cs",
+              "RelativeToolTip": "InternetClub.Core\\Dtos\\ServiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:55:58.485Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\ClientDto.cs",
+              "RelativeDocumentMoniker": "InternetClub.Core\\Dtos\\ClientDto.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\Dtos\\ClientDto.cs",
+              "RelativeToolTip": "InternetClub.Core\\Dtos\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:54:45.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "InternetClub.Dal\\Repositories\\IRepository.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "InternetClub.Dal\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:01:14.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "InternetClub.Dal\\Repositories\\Repository.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\Repository.cs",
+              "RelativeToolTip": "InternetClub.Dal\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:01:11.597Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ServiceRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\ServiceRepository.cs",
+              "RelativeDocumentMoniker": "InternetClub.Dal\\Repositories\\ServiceRepository.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\ServiceRepository.cs",
+              "RelativeToolTip": "InternetClub.Dal\\Repositories\\ServiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:01:09.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "StuffRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\StuffRepository.cs",
+              "RelativeDocumentMoniker": "InternetClub.Dal\\Repositories\\StuffRepository.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\StuffRepository.cs",
+              "RelativeToolTip": "InternetClub.Dal\\Repositories\\StuffRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:01:07.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "VisitRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\VisitRepository.cs",
+              "RelativeDocumentMoniker": "InternetClub.Dal\\Repositories\\VisitRepository.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\VisitRepository.cs",
+              "RelativeToolTip": "InternetClub.Dal\\Repositories\\VisitRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:01:03.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "InternetClub.Dal\\Repositories\\ClientRepository.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "InternetClub.Dal\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:00:42.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DataContext.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\DataContext.cs",
+              "RelativeDocumentMoniker": "InternetClub.Core\\DataContext.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Core\\DataContext.cs",
+              "RelativeToolTip": "InternetClub.Core\\DataContext.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAmwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:00:17.451Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Class1.cs",
+              "RelativeDocumentMoniker": "InternetClub.Dal\\Class1.cs",
+              "ToolTip": "C:\\Users\\sanya\\Desktop\\IntGame\\InternetClub.Console\\InternetClub.Dal\\Class1.cs",
+              "RelativeToolTip": "InternetClub.Dal\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T16:00:06.85Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
