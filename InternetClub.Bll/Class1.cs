@@ -1,4 +1,7 @@
-﻿namespace InternetClub.Bll;
+﻿namespace InternetClub.Bll
+{
+    public class Class1
+    {
 
-// Проект BLL заполняется сервисами в папке Services.
-
+    }
+}

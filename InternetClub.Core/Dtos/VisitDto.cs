@@ -26,6 +26,7 @@ namespace InternetClub.Core.Dtos
         public ServiceDto? Service { get; set; }
         public StuffDto? Stuff { get; set; }
 
-        
+
+
     }
 }

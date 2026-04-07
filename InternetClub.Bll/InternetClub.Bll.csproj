@@ -6,9 +6,4 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
-  <ItemGroup>
-    <ProjectReference Include="..\InternetClub.Core\InternetClub.Core.csproj" />
-    <ProjectReference Include="..\InternetClub.Dal\InternetClub.Dal.csproj" />
-  </ItemGroup>
-
 </Project>
