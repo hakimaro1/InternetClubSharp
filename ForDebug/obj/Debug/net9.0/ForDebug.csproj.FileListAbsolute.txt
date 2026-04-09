@@ -34,3 +34,8 @@ C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\obj\Debug\net9
 C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\obj\Debug\net9.0\ForDebug.pdb
 C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\obj\Debug\net9.0\ForDebug.genruntimeconfig.cache
 C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\obj\Debug\net9.0\ref\ForDebug.dll
+C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\bin\Debug\net9.0\InternetClub.UI.deps.json
+C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\bin\Debug\net9.0\InternetClub.UI.runtimeconfig.json
+C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\bin\Debug\net9.0\InternetClub.UI.exe
+C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\bin\Debug\net9.0\InternetClub.UI.dll
+C:\Users\sanya\Desktop\InternetClub\InternetClub.Console\ForDebug\bin\Debug\net9.0\InternetClub.UI.pdb

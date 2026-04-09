@@ -1,30 +1,20 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+namespace InternetClub.Core.Dtos;
 
-namespace InternetClub.Core.Dtos
+public class ClientDto
 {
-    public class ClientDto
-    {
-        public int Id { get; set; }  //Уникальный ID клиента
+    public int Id { get; set; }
 
-        public string LastName { get; set; } = string.Empty;//Фамилия 
+    public string? LastName { get; set; }
 
-        public string FirstName { get; set; } = string.Empty;//Имя
+    public string? FirstName { get; set; }
 
-        public string Phone { get; set; } = string.Empty;//Телефон
+    public string? Phone { get; set; }
 
-        public string Email { get; set; } = string.Empty;//Емайл
+    public string? Email { get; set; }
 
-        public int RegistrationDate { get; set; }//Дата регистрации (например, UnixTimeSeconds)
+    public int RegistrationDate { get; set; }
 
-        public decimal Balance { get; set; }//Балланс счета
+    public decimal Balance { get; set; }
 
-        public List<VisitDto> Visits { get; set; } = new();
-
-
-
-    }
+    public List<VisitDto> Visits { get; set; } = new();
 }

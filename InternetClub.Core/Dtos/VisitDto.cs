@@ -1,32 +1,22 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+namespace InternetClub.Core.Dtos;
 
-namespace InternetClub.Core.Dtos
+public class VisitDto
 {
-    public class VisitDto
-    {
-        public int Id { get; set; }//Уникальный ID посещения
+    public int Id { get; set; }
 
-        public int ClientId { get; set; }//Ссылка на клиента
+    public int ClientId { get; set; }
 
-        public int ServiceId { get; set; }//Ссылка на услугу/тариф
+    public int ServiceId { get; set; }
 
-        public int StuffId { get; set; }//Сотрудник оформивший посещение
+    public int StuffId { get; set; }
 
-        public TimeOnly StartDateTime { get; set; }//Начало сеанса (time)
+    public TimeOnly StartDateTime { get; set; }
 
-        public int Duration { get; set; }//Длительность (мин)
+    public int Duration { get; set; }
 
-        public decimal TotalPrice { get; set; }//Итоговая сумма за посещение
+    public decimal TotalPrice { get; set; }
 
-        public ClientDto? Client { get; set; }
-        public ServiceDto? Service { get; set; }
-        public StuffDto? Stuff { get; set; }
-
-
-
-    }
+    public ClientDto? Client { get; set; }
+    public ServiceDto? Service { get; set; }
+    public StuffDto? Stuff { get; set; }
 }

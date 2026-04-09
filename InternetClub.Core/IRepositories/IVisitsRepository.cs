@@ -1,4 +1,4 @@
-﻿using InternetClub.Core.Dtos;
+using InternetClub.Core.Dtos;
 
 namespace InternetClub.Core.IRepositories;
 
@@ -13,4 +13,10 @@ public interface IVisitsRepository
     void Update(VisitDto visit);
 
     void DeleteById(int id);
+
+    decimal SumTotalPrice();
+
+    int CountVisits();
+
+    double AverageDurationMinutes();
 }
