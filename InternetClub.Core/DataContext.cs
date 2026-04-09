@@ -15,7 +15,7 @@ public class DataContext : DbContext
 
     protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
     {
-        string connectionString = "Server=localhost;Port=5432;User Id=postgres;Password=1; Database=MyInternetClub_09.04.26;";
+        string connectionString = "Server=localhost;Port=5432;User Id=postgres;Password=1; Database=MyInternetClub_2.09.04.26;";
         optionsBuilder.UseNpgsql(connectionString);
     }
 

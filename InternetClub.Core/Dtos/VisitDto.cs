@@ -20,3 +20,16 @@ public class VisitDto
     public ServiceDto? Service { get; set; }
     public StuffDto? Stuff { get; set; }
 }
+
+public class StuffVisitsStatsDto
+{
+    public int StuffId { get; set; }
+
+    public string? StuffFullName { get; set; }
+
+    public int VisitsCount { get; set; }
+
+    public decimal TotalRevenue { get; set; }
+
+    public double AverageDurationMinutes { get; set; }
+}

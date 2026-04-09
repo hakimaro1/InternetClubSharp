@@ -80,4 +80,29 @@ public class VisitsRepository : IVisitsRepository
             ? _context.Visits.AsNoTracking().Average(v => (double)v.Duration)
             : 0d;
     }
+    //агрегационный запрос по нескольким сущностям” через EF Core:
+    //DTO результата и метод в IVisitsRepository/VisitsRepository,
+    //который группирует Visits по сотрудникам (Stuff) и считает Count/Sum/Average
+    //(это join Visits + Stuff, т.е. несколько сущностей). 
+    public List<StuffVisitsStatsDto> GetStuffVisitsStats()
+    {
+        return _context.Visits.AsNoTracking()
+            .Join(
+                _context.Stuff.AsNoTracking(),
+                v => v.StuffId,
+                s => s.Id,
+                (v, s) => new { Visit = v, Stuff = s }
+            )
+            .GroupBy(x => new { x.Stuff.Id, x.Stuff.FullName })
+            .Select(g => new StuffVisitsStatsDto
+            {
+                StuffId = g.Key.Id,
+                StuffFullName = g.Key.FullName,
+                VisitsCount = g.Count(),//VisitsCount (сколько визитов у сотрудника)
+                TotalRevenue = g.Sum(x => x.Visit.TotalPrice),//TotalRevenue (сумма TotalPrice по визитам)
+                AverageDurationMinutes = g.Average(x => (double)x.Visit.Duration)//AverageDurationMinutes (средняя длительность)
+            })
+            .OrderByDescending(x => x.TotalRevenue)
+            .ToList();
+    }
 }

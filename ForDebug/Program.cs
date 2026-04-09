@@ -1,4 +1,4 @@
-using InternetClub.Core;   
+using InternetClub.Core;
 using InternetClub.Core.Dtos;
 using Microsoft.EntityFrameworkCore;
 

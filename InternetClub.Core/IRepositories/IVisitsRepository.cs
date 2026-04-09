@@ -19,4 +19,6 @@ public interface IVisitsRepository
     int CountVisits();
 
     double AverageDurationMinutes();
+
+    List<StuffVisitsStatsDto> GetStuffVisitsStats();
 }
